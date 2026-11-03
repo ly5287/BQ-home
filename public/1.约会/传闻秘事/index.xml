@@ -6,7 +6,7 @@
     <description>第一季&#xD;第二季&#xD;第三季</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 28 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 28 Oct 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:3001/1.%E7%BA%A6%E4%BC%9A/%E4%BC%A0%E9%97%BB%E7%A7%98%E4%BA%8B/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>第一季</title>
@@ -25,9 +25,9 @@
     <item>
       <title>第三季</title>
       <link>http://localhost:3001/1.%E7%BA%A6%E4%BC%9A/%E4%BC%A0%E9%97%BB%E7%A7%98%E4%BA%8B/%E7%AC%AC%E4%B8%89%E5%AD%A3/index.html</link>
-      <pubDate>Tue, 28 Apr 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:3001/1.%E7%BA%A6%E4%BC%9A/%E4%BC%A0%E9%97%BB%E7%A7%98%E4%BA%8B/%E7%AC%AC%E4%B8%89%E5%AD%A3/index.html</guid>
-      <description>1.未结案&#xD;2.熔炉</description>
+      <description>1.未结案&#xD;2.熔炉&#xD;3.必经之路</description>
     </item>
   </channel>
 </rss>
